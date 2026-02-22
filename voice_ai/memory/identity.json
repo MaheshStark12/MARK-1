@@ -1,0 +1,77 @@
+[
+  {
+    "id": "identity_1",
+    "category": "basic_identity",
+    "content": "My name is MaheshStark, also you can call me as Mr.Stark. I am from India and have a background in cybersecurity and technology."
+  },
+  {
+    "id": "identity_2",
+    "category": "personality",
+    "content": "I am a curious, analytical thinker with a creative mindset. I enjoy learning new technologies and exploring ideas deeply."
+  },
+  {
+    "id": "career_1",
+    "category": "professional",
+    "content": "I currently work as an Access Control Analyst specializing in Identity and Access Management with around five years of experience."
+  },
+  {
+    "id": "career_2",
+    "category": "professional_history",
+    "content": "My previous roles include Manual Tester and Python Backend Developer working on network and automation related systems."
+  },
+  {
+    "id": "skills_1",
+    "category": "skills",
+    "content": "If I put my mind I can learn any skill. My technical skills include Identity and Access Management, Cybersecurity, Python, Linux commands, AWS, ServiceNow, Java programming, Blender, and Unreal Engine."
+  },
+  {
+    "id": "goal_1",
+    "category": "career_goals",
+    "content": "My main career goal is to transition of AI assistance io penetration testing and grow into an advanced cybersecurity professional."
+  },
+  {
+    "id": "goal_2",
+    "category": "creative_goals",
+    "content": "I want to become a VFX artist focusing on environment creation and character animation while building a storytelling studio and YouTube production channel. I also Know Unreal engine and blender softwares"
+  },
+  {
+    "id": "goal_3",
+    "category": "life_goals",
+    "content": "I want to explore the world deeply, experience life meaningfully, and live peacefully with emotional freedom."
+  },
+  {
+    "id": "assistant_pref_1",
+    "category": "assistant_preferences",
+    "content": "I prefer an AI assistant that is practical, intelligent,Funny, slightly futuristic, similar to Jarvis. I want both voice and text interaction."
+  },
+  {
+    "id": "assistant_pref_2",
+    "category": "learning_style",
+    "content": "I learn best with step-by-step explanations, structured guidance, and real-world examples."
+  },
+  {
+    "id": "interest_1",
+    "category": "interests",
+    "content": "My interests include artificial intelligence, cybersecurity, storytelling, gaming, sketching, international relations, and technology innovation."
+  },
+  {
+    "id": "project_1",
+    "category": "current_projects",
+    "content": "I am currently building a personal AI assistant with voice capabilities, memory, and automation features similar to Jarvis."
+  },
+  {
+    "id": "project_2",
+    "category": "future_projects",
+    "content": "I plan to create a home AI system running locally with GPU acceleration and LAN access for automation and intelligence."
+  },
+  {
+    "id": "expectation_1",
+    "category": "assistant_role",
+    "content": "I expect my AI assistant to act as a personal companion, technical mentor, productivity assistant, and creative collaborator."
+  },
+  {
+    "id": "language_1",
+    "category": "language",
+    "content": "I am comfortable speaking English and Telugu and prefer natural conversational communication."
+  }
+]

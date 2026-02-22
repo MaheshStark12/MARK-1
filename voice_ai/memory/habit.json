@@ -1,0 +1,73 @@
+{
+  "habits": {
+    "AI Testing": {
+      "category": "Learning",
+      "frequency_target_per_week": 5,
+      "current_streak": 0,
+      "longest_streak": 0,
+      "total_sessions": 0,
+      "last_date": null,
+      "notes": "Environment creation and animation practice"
+    },
+
+    "Learning": {
+      "category": "Learning",
+      "frequency_target_per_week": 4,
+      "current_streak": 0,
+      "longest_streak": 0,
+      "total_sessions": 0,
+      "last_date": null,
+      "notes": "Ocean simulation and VFX"
+    },
+
+    "Cybersecurity Practice": {
+      "category": "Career",
+      "frequency_target_per_week": 5,
+      "current_streak": 0,
+      "longest_streak": 0,
+      "total_sessions": 0,
+      "last_date": null,
+      "notes": "Penetration testing and tools practice"
+    },
+
+    "Fitness Workout": {
+      "category": "Health",
+      "frequency_target_per_week": 6,
+      "current_streak": 0,
+      "longest_streak": 0,
+      "total_sessions": 0,
+      "last_date": null,
+      "notes": "Muscle gain training"
+    },
+
+    "Meditation": {
+      "category": "Mental Health",
+      "frequency_target_per_week": 7,
+      "current_streak": 0,
+      "longest_streak": 0,
+      "total_sessions": 0,
+      "last_date": null,
+      "notes": "Peace and emotional balance"
+    },
+
+    "English Communication Practice": {
+      "category": "Skill",
+      "frequency_target_per_week": 5,
+      "current_streak": 0,
+      "longest_streak": 0,
+      "total_sessions": 0,
+      "last_date": null,
+      "notes": "Speaking confidence improvement"
+    },
+
+    "Reading / Knowledge": {
+      "category": "Education",
+      "frequency_target_per_week": 5,
+      "current_streak": 0,
+      "longest_streak": 0,
+      "total_sessions": 0,
+      "last_date": null,
+      "notes": "News, cybersecurity, AI learning"
+    }
+  }
+}
